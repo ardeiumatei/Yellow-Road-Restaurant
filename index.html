@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Yellow Road Restaurant">
+    <meta name="author" content="Ardeiu Sebastian-Matei">
+    <title>Yellow Road Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <style>
+        body {
+            margin-top: 85px;
+            background-color: rgba(255, 162, 0, 0.5);
+        }
+
+        footer {
+            background-color: rgb(255, 255, 255);
+            padding: 5px;
+        }
+
+        nav {
+            background-color: #f8f9fa;
+        }
+
+        h2 {
+            margin-bottom: 35px;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            font-weight: light;
+            margin-top: 20px;
+        }
+
+        .imageshadow {
+            box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.216);
+        }
+
+        .carousel-caption {
+            bottom: 50%;
+            transform: translateY(50%);
+        }
+
+        .carousel-caption h5 {
+            font-size: 2rem;
+            font-weight: bold;
+            background-color: rgba(255, 162, 0, 0.5);
+            border-radius: 20px;
+            padding: 10px;
+        }
+
+        .carousel-item {
+            height: 400px;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .carousel-item img {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <section id="navbar">
+            <nav class="navbar navbar-expand-md fixed-top p-1 shadow ">
+                <div class="container-fluid">
+                    <a href="index.html" class="navbar-brand justify-content-center">
+                        <img src="Photos/icon.png" alt="Icon" width="30" height="30"
+                            class="d-inline-block align-text-top">
+                        <span class="fw-bold text-black align-middle">Yellow Road Restaurant</span>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-end align-center" id="navbarNav">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a href="#About-us" class="nav-link">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#Menu" class="nav-link">Menu</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#Program" class="nav-link">Program</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#Reviews" class="nav-link">Reviews</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#Contact" class="nav-link">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </section>
+
+        <section id="introducere">
+            <div class="container p-4 bg-white shadow">
+                <div class="row align-items-center">
+                    <div class="col allign-middle col-centered">
+                        <h1 class="text-center fw-bold text-warning border border-warning p-2">Yellow Road Restaurant</h1>
+                        <p class="lead text-center">Enjoy your stay.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="slider">
+            <div id="carousel" class="carousel slide w-100 align-content-center mx-auto my-3" data-bs-ride="carousel">
+                <div class="carousel-inner rounded-2 align-items-center my-3">
+                    <div class="carousel-item active">
+                        <img src="Photos/food/photo-1541167113378-1f06d813887f.jpg"
+                            class="d-block w-100 mw-auto object-fit-crop" alt="Chef in the kitchen">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Photos/food/social-media.jpg" class="d-block w-100 mw-auto" alt="Photo of food">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Photos/food/restaurant.jpg" class="d-block w-100" alt="Empty restaurant">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Photos/food/t.jpg" class="d-block w-100" alt="Food on counter">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Photos/food/assorted-assortment.jpg" class="d-block w-100" alt="Sweet treats">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+
+
+        <section id="About-us">
+            <div class="my-5 p-4 px-5 shadow bg-white">
+                <h2 class="display-5 text-center">About Us</h2>
+                <div class="row m3">
+                    <img src="Photos/drinks/friends-with-beer-posing-for-selfie.jpg" alt="People with beers"
+                        class="img-fluid col-2 col-lg-3 object-fit-cover d-md-block d-none">
+                    <p class="lead ps-3 rounded-3 col-10 col-lg-9">Established in 2004, we are a family-owned and
+                        operated cafe located in DC's Golden Triangle at 17th & L Street NW. At our restaurant you will
+                        find real, whole food prepared fresh daily. Everything we serve from breakfast to our
+                        sandwiches, salads, soups & more are made to order using only the freshest, highest quality
+                        ingredients. Many of our authentic recipes are inspired from the Mediterranean with unique
+                        spices and bold flavors that you can taste in every bite. Our casual atmosphere, quality food,
+                        friendly staff and attentive service are what we have become known for and keeps our customers
+                        coming back and back again. We look forward to serving you!</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="Menu">
+            <div class="my-5 p-4 px-5 shadow bg-white" id="Menu">
+                <h2 class="display-5 text-center">Menu</h2>
+                <p class="lead ps-3 rounded-3">We're just a click away, order online for fast delivery or in-store
+                    pick-up. Flavorful, fresh, and made for groups: signature platters and individually packaged items
+                    for every occasion.</p>
+                <div class="row align-items-center justify-content-center">
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="card-body text-center py-4 shadow p-3">
+                            <h3 class="card-title">Breakfast <span class="badge text-bg-warning">Offer</span></h3>
+                            <img src="Photos/food/fluffy.jpg" alt="Pancakes on a plate"
+                                class="img-fluid w-100 p-3 object-fit-crop imageshadow">
+                            <p class="lead card-subtitle">Here are our options for breakfast!</p>
+                            <a href="Index.html" class="btn btn-outline-warning btn-lg mt-3">See more</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="card-body text-center py-4 shadow p-3">
+                            <h3 class="card-title">Lunch <span class="badge text-bg-warning">Offer</span></h3>
+                            <img src="Photos/food/fish.jpg" alt="Fish on a plate"
+                                class="img-fluid w-100 p-3 object-fit-crop imageshadow">
+                            <p class="lead card-subtitle">Here are our options for lunch!</p>
+                            <a href="Index.html" class="btn btn-outline-warning btn-lg mt-3">See more</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="card-body text-center py-4 shadow p-3">
+                            <h3 class="card-title">Drinks</h3>
+                            <img src="Photos/drinks/aperol.jpg" alt="Cocktail in a glass"
+                                class="img-fluid w-100 p-3 object-fit-crop imageshadow">
+                            <p class="lead card-subtitle">Here are our options for drinks!</p>
+                            <a href="Index.html" class="btn btn-outline-warning btn-lg mt-3">See more</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-xl-3">
+                        <div class="card-body text-center py-4 shadow p-3">
+                            <h3 class="card-title">Deserts</h3>
+                            <img src="Photos/food/berries-blueberries-cake.jpg" alt="Cake on a plate"
+                                class="img-fluid w-100 p-3 object-fit-crop imageshadow">
+                            <p class="lead card-subtitle">Here are our options for deserts!</p>
+                            <a href="Index.html" class="btn btn-outline-warning btn-lg mt-3">See more</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section id="Program">
+            <div class="my-5 p-4 px-5 shadow bg-white" id="Program">
+                <h2 class="display-5 text-center">Program</h2>
+                <div class="mx-auto">
+                    <h3 class="text-center">Monday to Friday</h3>
+                    <p class="lead ps-3 text-center">8 AM-10 PM</p>
+                    <h3 class="text-center">Saturday & Sunday</h3>
+                    <p class="lead ps-3 text-center">9 AM-10 PM</p>
+                    <h3 class="text-center">Kitchen</h3>
+                    <p class="lead ps-3 text-center">Closes 9:30 PM</p>
+                </div>
+        </section>
+
+        <section id="Reviews">
+            <div class="my-5 p-4 px-5 shadow bg-white" id="Reviews">
+                <h2 class="display-5 text-center">Reviews</h2>
+                <div class="row">
+                    <div class="col-4 d-md-block d-none">
+                        <img src="Photos/drinks/alcohol-ale.jpg" alt="Beer dispensers"
+                            class=" w-100 col-12 col-lg-6 object-fit-crop imageshadow">
+                    </div>
+                    <div class="col-12 col-md-8">
+                        <p class="lead ps-3">"Bought & picked up a birthday cake from here a bit ago & wanted to leave
+                            my thoughts! i've been here a couple of times throughout the past years, and the ice cream
+                            seems pretty consistent (that being said, i'm very basic and almost always get some
+                            combination of chocolate loll). it was my first time getting an ice cream cake though, which
+                            was quite exciting!"</p>
+                        <p class="lead ps-3 rounded-3">"We had our annual girl's dinner here and it was a great choice.
+                            The place was really nice, great dinner vibes with friends, date night, even casual business
+                            dinner. Swanky, but warm and inviting."</p>
+                        <p class="lead ps-3 rounded-3">"My husband and I went here for our date night. We were one of
+                            the first to arrive, so we just waited in their lounge area until they opened. The space was
+                            open and had a huge fiddle-leaf tree in the center."</p>
+                        <p class="lead ps-3 rounded-3">"New spot in town that I've been trying to test out for awhile.
+                            The Yellow Road Restaurant has creative food concepts, beautiful presentation, a great waterfront
+                            location, and friendly service. I wanted to love the food a little more than I did, though.
+                            Everything was good, but nothing quite had that wow factor. A few dishes felt like they were
+                            one or two tweaks away from being really good."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="Contact">
+            <div class="my-5 p-5 px-5 shadow bg-white" id="Contact">
+                <h2 class="display-5">Contact</h2>
+                <div class="row">
+                    <div class="col-lg-4 col-md-12">
+                        <h3>Phone</h3>
+                        <p class="lead">+11 111 111 111</p>
+                    </div>
+                    <div class="col-lg-4 col-md-12">
+                        <h3>Email</h3>
+                        <p class="lead">example@gmail.com</p>
+                    </div>
+                    <div class="col-lg-4 col-md-12">
+                        <h3>Address</h3>
+                        <p class="lead">L Street NW, Nr. 17, US
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="footer">
+            <footer class="main-footer p-3">
+                <div class="container">
+                    <div class="d-flex justify-content-between allign-middle">
+                        <a href="index.html" class="navbar-brand">
+                            <img src="Photos/icon.png" alt="Icon" width="30" height="30"
+                                class="d-inline-block align-text-top">
+                            <span class="fw-bold text-black align-middle">Yellow Road Restaurant</span>
+                        </a>
+                        <ul class="nav">
+                            <li class="me-2">
+                                <a href="https://mail.google.com/mail/u/0/">
+                                    <img src="Photos/mail.png" alt="Email logo" width="30" height="30" />
+                                </a>
+                            </li>
+                            <li class="me-2">
+                                <a href="https://www.facebook.com">
+                                    <img src="Photos/facebook.png" alt="facebook logo" width="30" height="30" />
+                                </a>
+                            </li>
+                            <li class="me-2 justify-content-end list-unstyled d-flex">
+                                <a href="https://www.instagram.com">
+                                    <img src="Photos/instagram.png" alt="instagram logo" width="30" height="30" />
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>© 2026 Yellow Road Restaurant, Inc</div>
+                </div>
+            </footer>
+        </section>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+            crossorigin="anonymous"></script>
+    </div>
+</body>
+
+</html>
